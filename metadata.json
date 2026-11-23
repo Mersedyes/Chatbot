@@ -1,0 +1,8 @@
+{
+  "name": "Maplewick Support Chatbot",
+  "description": "Customer support chatbot for Maplewick Software and Maplewick Desk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
