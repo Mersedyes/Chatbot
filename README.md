@@ -1,4 +1,5 @@
 # Maplewick Support Chatbot
+[![CI](https://github.com/Mersedyes/Chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/Mersedyes/Chatbot/actions/workflows/ci.yml)
 
 A customer support chatbot for **Maplewick Software**, a made-up company that sells Maplewick Desk, a cloud-based IT helpdesk and asset-tracking tool. The bot answers customer questions **only** from the company's knowledge base, refuses anything off topic, and sends anything it can't answer to a human support contact.
 
