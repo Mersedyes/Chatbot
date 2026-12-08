@@ -5,6 +5,8 @@ A customer support chatbot for **Maplewick Software**, a made-up company that se
 > **Coursework project.** Built for MBA 601 (University of Southern Indiana, Fall 2026), Module 5. Maplewick Software, its product, its people, its prices and its policies are all invented. Contact details use the reserved `.example` domain and `555` phone numbers.
 
 **Live app:** `https://ai.studio/apps/bfdbc164-a521-4dfe-ab0e-a30f397a924d`
+<img width="1380" height="770" alt="Screenshot 2026-12-07 at 7 43 45 PM" src="https://github.com/user-attachments/assets/b88fc738-f86f-46c4-8c81-08dab0ca1139" />
+
 
 ---
 
