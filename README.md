@@ -4,9 +4,11 @@
 A customer support chatbot for **Maplewick Software**, a made-up company that sells Maplewick Desk, a cloud-based IT helpdesk and asset-tracking tool. The bot answers customer questions **only** from the company's knowledge base, refuses anything off topic, and sends anything it can't answer to a human support contact.
 
 > **Coursework project.** Built for MBA 601 (University of Southern Indiana, Fall 2026), Module 5. Maplewick Software, its product, its people, its prices and its policies are all invented. Contact details use the reserved `.example` domain and `555` phone numbers.
+>
+>  **Companion project:** [Maplewick Access Triage Agent](https://github.com/Mersedyes/maplewick-access-triage-agent), an internal AI agent for the same fictional company that triages employee software access requests.
 
-**Live app:** `https://ai.studio/apps/bfdbc164-a521-4dfe-ab0e-a30f397a924d`
-<img width="1380" height="770" alt="Screenshot 2026-12-07 at 7 43 45 PM" src="https://github.com/user-attachments/assets/b88fc738-f86f-46c4-8c81-08dab0ca1139" />
+**Live app:** https://ai.studio/apps/bfdbc164-a521-4dfe-ab0e-a30f397a924d
+<img width="1380" height="770" alt="Maplewick Support Chatbot answering a pricing question" src="https://github.com/user-attachments/assets/b88fc738-f86f-46c4-8c81-08dab0ca1139" />
 
 
 ---
