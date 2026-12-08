@@ -144,7 +144,6 @@ curl http://localhost:3000/api/health
 ```
 
 ### Troubleshooting
-- **`npm install` fails with `ERESOLVE` mentioning esbuild.** The project pins `esbuild` `^0.25.0`, but Vite 8 expects `^0.27.0` or `^0.28.0`. Either change `esbuild` to `^0.28.0` under `devDependencies` in `package.json`, or run `npm install --legacy-peer-deps`.
 - **"Gemini API key is not configured."** Set `GEMINI_API_KEY` in `.env` and restart the server.
 - **"Support chat is receiving high volume right now."** You've hit a free-tier rate limit. Wait a minute and try again.
 
